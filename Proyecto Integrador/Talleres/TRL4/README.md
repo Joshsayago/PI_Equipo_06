@@ -84,7 +84,6 @@ Para realizar las pruebas se consideraron los siguientes materiales y recursos:
 - Placa de desarrollo XIAO ESP32-S3 Sense.
 - Módulo GPS.
 - Anillo LED RGB WS2812.
-- Cámara del sistema.
 - Fuente de alimentación o batería del prototipo.
 - Computadora para acceder a la plataforma digital.
 - Plataforma web de CrackScan.
@@ -355,7 +354,6 @@ Para garantizar la trazabilidad de los resultados, se propone mantener un regist
 Durante esta etapa experimental se consideran los siguientes aspectos como puntos de evaluación y mejora:
 
 - **Geolocalización:** evaluar la estabilidad de la adquisición de coordenadas y su precisión respecto de una ubicación de referencia.
-- **Señalización visual:** comprobar la respuesta del anillo LED ante todos los estados de funcionamiento definidos.
 - **Análisis de imágenes:** evaluar el desempeño del procedimiento de detección y caracterización de grietas mediante imágenes con información de referencia.
 - **Mediciones geométricas:** establecer un procedimiento de calibración para convertir las dimensiones expresadas en píxeles a unidades físicas.
 - **Integración de módulos:** comprobar la transferencia de información entre los componentes electrónicos y la plataforma digital.
@@ -408,5 +406,4 @@ De esta manera, el TRL 4 constituye una etapa de validación tecnológica en lab
 [6] Centro Nacional de Estimación, Prevención y Reducción del Riesgo de Desastres (CENEPRED), "Sistema de Información para la Gestión del Riesgo de Desastres (SIGRID)." Disponible en: https://sigrid.cenepred.gob.pe/sigridv3/
 
 ---
-
-**Nota metodológica:** La formulación de los procedimientos y la descripción de las funciones no sustituyen los resultados experimentales. Las afirmaciones sobre funcionamiento, integración, precisión y desempeño deberán sustentarse con las pruebas y evidencias efectivamente obtenidas.
+ 
